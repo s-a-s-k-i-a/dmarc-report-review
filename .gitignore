@@ -1,0 +1,18 @@
+# Local reports and mail exports
+*.xml
+*.gz
+*.gzip
+*.zip
+*.eml
+*.mbox
+*.json
+*.jsonl
+
+# Local state and development files
+*.sqlite*
+*.db*
+*.env
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

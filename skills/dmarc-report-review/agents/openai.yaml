@@ -1,0 +1,4 @@
+interface:
+  display_name: "DMARC Report Review"
+  short_description: "Review local DMARC aggregate reports offline"
+  default_prompt: "Use $dmarc-report-review to summarize the local aggregate reports I supply and flag duplicates or errors."
